@@ -1,6 +1,6 @@
 <div align="center">
 
-# OpenFable
+# Paradigm
 
 **Coming Soon** — A new open model from [Automate Digital](https://automatedigital.ai/)
 
@@ -16,11 +16,11 @@
 
 ---
 
-> **Note:** OpenFable has not been released yet. This repository is a placeholder. Model weights, evaluation results, deployment guides, and usage examples will be published here when the model launches on the [Automate Digital Hugging Face organization](https://huggingface.co/automatedigital).
+> **Note:** Paradigm has not been released yet. This repository is a placeholder. Model weights, evaluation results, deployment guides, and usage examples will be published here when the model launches on the [Automate Digital Hugging Face organization](https://huggingface.co/automatedigital).
 
 ## 1. Model Introduction
 
-OpenFable is an upcoming open model from [Automate Digital](https://automatedigital.ai/) — a product design, engineering, and marketing studio turned AI automation agency. Built for real-world agency workflows, OpenFable is designed to combine strong language understanding with practical agentic capabilities for automation, tooling, and production use cases.
+Paradigm is an upcoming open model from [Automate Digital](https://automatedigital.ai/) — a product design, engineering, and marketing studio turned AI automation agency. Built for real-world agency workflows, Paradigm is designed to combine strong language understanding with practical agentic capabilities for automation, tooling, and production use cases.
 
 Details on architecture, training, and capabilities will be shared at release.
 
@@ -50,7 +50,7 @@ Details on architecture, training, and capabilities will be shared at release.
 
 Benchmark results will be published at release.
 
-| Benchmark | OpenFable | Notes |
+| Benchmark | Paradigm | Notes |
 | --- | --- | --- |
 | *TBD* | — | Coming soon |
 
@@ -61,7 +61,7 @@ Quantization details and supported formats will be documented here at release.
 ## 5. Deployment
 
 > [!Note]
-> Deployment instructions, recommended inference engines, and hardware requirements will be added when OpenFable is released.
+> Deployment instructions, recommended inference engines, and hardware requirements will be added when Paradigm is released.
 
 Planned sections:
 
@@ -83,7 +83,7 @@ def simple_chat(client: openai.OpenAI, model_name: str):
     messages = [
         {
             "role": "system",
-            "content": "You are OpenFable, an AI assistant created by Automate Digital.",
+            "content": "You are Paradigm, an AI assistant created by Automate Digital.",
         },
         {
             "role": "user",
@@ -109,7 +109,7 @@ License terms for the code repository and model weights will be published at rel
 
 ## 8. Contact Us
 
-Questions about OpenFable or [Automate Digital](https://automatedigital.ai/)?
+Questions about Paradigm or [Automate Digital](https://automatedigital.ai/)?
 
 - **Email:** [hello@automatedigital.ai](mailto:hello@automatedigital.ai)
 - **Website:** [https://automatedigital.ai/](https://automatedigital.ai/)
